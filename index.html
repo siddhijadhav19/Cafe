@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Café Delight</title>
+  <style>
+    /* Reset and base styles */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #fff8f0;
+      color: #3e2c20;
+      line-height: 1.6;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    a {
+      color: #a05a2c;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+
+    /* Header */
+    header {
+      background-color: #a05a2c;
+      color: white;
+      padding: 1.5rem 2rem;
+      text-align: center;
+      box-shadow: 0 2px 8px rgba(160, 90, 44, 0.4);
+    }
+    header h1 {
+      font-family: 'Georgia', serif;
+      font-size: 2.8rem;
+      margin-bottom: 0.2rem;
+      letter-spacing: 2px;
+    }
+    header p {
+      font-style: italic;
+      font-size: 1.1rem;
+    }
+
+    /* Main Content */
+    main {
+      flex: 1;
+      max-width: 900px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+    }
+
+    /* Menu Section */
+    #menu {
+      margin-bottom: 3rem;
+    }
+    #menu h2 {
+      font-family: 'Georgia', serif;
+      font-size: 2rem;
+      margin-bottom: 1rem;
+      border-bottom: 3px solid #a05a2c;
+      display: inline-block;
+      padding-bottom: 0.3rem;
+    }
+    .menu-items {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+    }
+    .menu-item {
+      background: #fff4e6;
+      border: 1px solid #e3c9a7;
+      border-radius: 8px;
+      padding: 1rem 1.5rem;
+      box-shadow: 0 2px 5px rgba(160, 90, 44, 0.15);
+      transition: box-shadow 0.3s ease;
+    }
+    .menu-item:hover {
+      box-shadow: 0 6px 15px rgba(160, 90, 44, 0.3);
+    }
+    .menu-item h3 {
+      margin-bottom: 0.4rem;
+      font-family: 'Georgia', serif;
+      font-size: 1.3rem;
+      color: #6b4c2a;
+    }
+    .menu-item p {
+      font-size: 0.95rem;
+      margin-bottom: 0.6rem;
+    }
+    .price {
+      font-weight: bold;
+      color: #a05a2c;
+    }
+
+    /* About Section */
+    #about {
+      margin-bottom: 3rem;
+    }
+    #about h2 {
+      font-family: 'Georgia', serif;
+      font-size: 2rem;
+      margin-bottom: 1rem;
+      border-bottom: 3px solid #a05a2c;
+      display: inline-block;
+      padding-bottom: 0.3rem;
+    }
+    #about p {
+      max-width: 700px;
+      font-size: 1.1rem;
+      color: #5a3e1b;
+      line-height: 1.7;
+    }
+
+    /* Footer */
+    footer {
+      background-color: #a05a2c;
+      color: white;
+      text-align: center;
+      padding: 1.2rem 1rem;
+      font-size: 0.9rem;
+      box-shadow: 0 -2px 8px rgba(160, 90, 44, 0.4);
+    }
+    footer a {
+      color: #ffe6c1;
+    }
+
+    /* Responsive */
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 2rem;
+      }
+      #menu .menu-items {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Café Delight</h1>
+    <p>Your cozy spot for the perfect brew ☕️</p>
+  </header>
+
+  <main>
+    <section id="menu">
+      <h2>Our Menu</h2>
+      <div class="menu-items">
+        <div class="menu-item">
+          <h3>Espresso</h3>
+          <p>Rich, full-bodied espresso with a smooth crema.</p>
+          <p class="price">$2.50</p>
+        </div>
+        <div class="menu-item">
+          <h3>Cappuccino</h3>
+          <p>Espresso topped with steamed milk foam.</p>
+          <p class="price">$3.50</p>
+        </div>
+        <div class="menu-item">
+          <h3>Latte</h3>
+          <p>Creamy espresso with steamed milk and a light layer of foam.</p>
+          <p class="price">$4.00</p>
+        </div>
+        <div class="menu-item">
+          <h3>Mocha</h3>
+          <p>Espresso, chocolate, and steamed milk topped with whipped cream.</p>
+          <p class="price">$4.50</p>
+        </div>
+        <div class="menu-item">
+          <h3>Herbal Tea</h3>
+          <p>A soothing blend of herbs and spices.</p>
+          <p class="price">$2.00</p>
+        </div>
+        <div class="menu-item">
+          <h3>Freshly Baked Croissant</h3>
+          <p>Buttery and flaky, perfect with your morning coffee.</p>
+          <p class="price">$3.00</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2>About Us</h2>
+      <p>
+        Café Delight is a neighborhood favorite where coffee lovers gather to enjoy hand-crafted drinks and freshly baked goods in a warm and welcoming environment. Our passion is to serve the perfect cup and create a space you love to visit.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Café Delight — 123 Coffee Street, Coffee City</p>
+    <p>Follow us on <a href="https://instagram.com" target="_blank" rel="noopener">Instagram</a> &amp; <a href="https://facebook.com" target="_blank" rel="noopener">Facebook</a></p>
+  </footer>
+</body>
+</html>
